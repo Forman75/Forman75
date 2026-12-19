@@ -1,18 +1,8 @@
-<!-- Оригинальная кибер-шапка с эффектом Venom и плавным появлением -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1f2937,100:61afef&height=200&section=header&text=Andrei%20Kim%20%7C%20Forman75&fontSize=42&fontColor=ffffff&animation=scaleIn&fontAlignY=40&desc=Information%20Security%20%E2%80%A2%20Software%20Development&descAlignY=65&descSize=18&stroke=61afef&strokeWidth=1" width="100%" alt="Header" />
-</p>
-
 <!-- Анимация сканера / статуса в стиле кибербезопасности -->
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=61AFEF&center=true&vCenter=true&width=750&height=45&lines=%5B%2B%5D+Identity+Verified%3A+Andrei+Kim+(%40Forman75)+%F0%9F%91%8B;%5B%2B%5D+Role%3A+Information+Security+Specialist+%F0%9F%9B%A1%EF%B8%8F;%5B%2B%5D+Education%3A+3rd+Year+Student+at+RTU+MIREA+%F0%9F%8E%93;%5B%2B%5D+Arsenal%3A+C%2B%2B+%E2%80%A2+Python+%E2%80%A2+PowerShell+%E2%80%A2+Kali+Linux+%E2%9A%A1" alt="Typing SVG" />
   </a>
-</p>
-
-<!-- Счетчик просмотров профиля (без ссылок на соцсети и связь) -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Forman75&label=Profile%20Views&color=61afef&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <!-- Анимированный неоновый разделитель -->
@@ -162,9 +152,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Forman75/Forman75/output/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/Forman75/Forman75/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-</p>
-
-<!-- Анимированный футер -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:61afef&height=120&section=footer" width="100%" alt="Footer" />
 </p>
